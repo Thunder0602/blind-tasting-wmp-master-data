@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ヘルプ・使い方 - Blind Tasting Buddy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+      line-height: 1.7;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      background-color: #121212;
+      color: #f0f0f0;
+    }
+    h1 {
+      font-size: 1.5rem;
+      border-bottom: 1px solid #333;
+      padding-bottom: 10px;
+    }
+    h2 {
+      font-size: 1.12rem;
+      margin-top: 30px;
+      color: #26c6da;
+    }
+    h3 {
+      font-size: 0.98rem;
+      margin-top: 18px;
+      color: #ffb74d;
+    }
+    p, li {
+      font-size: 0.95rem;
+      color: #d8d8d8;
+    }
+    code {
+      background-color: #1e1e1e;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88em;
+      color: #ffb74d;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #1e1e1e;
+      color: #26c6da;
+    }
+    a {
+      color: #ffb74d;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #9e9e9e;
+    }
+    .note {
+      background-color: #1e1e1e;
+      border-left: 3px solid #ffb74d;
+      padding: 10px 14px;
+      margin: 12px 0;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>ヘルプ・使い方</h1>
+  <p class="meta">対象アプリ: Blind Tasting Buddy<br>最終更新日: 2026年12月23日</p>
+
+  <p>Blind Tasting Buddy は、ワインの外観・香り・味わいから候補品種・スタイルを絞り込み、振り返り記録を端末内に残せるブラインドテイスティング支援アプリです。</p>
+
+  <h2>1. 基本機能の使い方</h2>
+
+  <h3>1-1. テイスティング入力</h3>
+  <ol>
+    <li>ホーム画面から赤・白を選び、テイスティング入力を開始します。</li>
+    <li>「色・外観」「香り」「味わい（チャート）」「メモ」タブで感じた特徴を選びます。</li>
+    <li>答え合わせ・振り返り画面で上位候補を確認し、「自分の予想」と「正解ワイン」を選んで保存します。</li>
+  </ol>
+  <ul>
+    <li><strong>多く選択しすぎない:</strong> 迷った特徴まで大量に選ぶと、選択数に応じて適合度の分母が広がり候補同士の差が小さくなります。グラスからはっきり拾えた特徴に絞るほど推論が安定します。</li>
+    <li><strong>迷うチャート軸は未入力のままでOK:</strong> 未入力の軸は判定から除外され、入力済みの軸だけで近似度を計算します。</li>
+    <li><strong>写真や正解は後で履歴詳細から編集可能:</strong> ワイン会の最中など正解発表の前に記録したい場合は、正解ワインを「未確定」のまま保存できます。あとから履歴詳細画面を開き、正解ワインの確定・変更（未確定戻し可）、ボトルラベル写真の追加・差し替え（カメラ撮影／アルバム選択）、反省点・気づきメモの更新ができます。</li>
+    <li><strong>アルコール度数・ヴィンテージの予想／正解比較:</strong> 答え合わせ画面と履歴詳細画面で、アルコール度数（<code>0.5%</code> 刻み・直接入力可）とヴィンテージ（西暦または <code>NV</code>）の予想・正解を比較・保存できます。これらは品種候補ランキングの判定対象外です。差分は完全一致がシアン、アルコール度数 <code>±0.5%</code> 以内差・ヴィンテージ <code>±1年</code> 差が黄色、アルコール度数 <code>±0.6%</code> 以上差・ヴィンテージ <code>±2年以上</code> 差・<code>NV</code> と西暦の違いがアンバーで表示されます。</li>
+    <li><strong>履歴の検索・絞り込み:</strong> ホーム画面の検索欄（ひらがな入力可）とフィルタチップ（すべて／赤／白／的中のみ／未確定）で過去の記録を絞り込めます。</li>
+  </ul>
+
+  <h3>1-2. ワインマスタ管理・CSV読み込み</h3>
+  <ul>
+    <li><strong>初期マスタから利用者が編集可能:</strong> 内蔵の初期マスタをもとに、よく飲む産地スタイルや独自品種を画面上から追加・編集できます。15列 CSV による一括インポートにも対応しています。</li>
+    <li><strong>カスタマイズしたワインマスタはバックアップしておくことを推奨:</strong> 編集・CSV取込したレコードは端末内で保護されますが、端末故障や誤操作に備えて「ZIPバックアップ書き出し」で定期的に控えを残すことをおすすめします。</li>
+  </ul>
+  <p>タグ付けのコツとして、次の目安数で 3 区分へ振り分けると推論の偏りを防げます。</p>
+  <table>
+    <thead>
+      <tr>
+        <th>区分（CSV列名）</th>
+        <th>目安数</th>
+        <th>タグ付けのコツ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>必須特徴タグ<br><code>essential_tags</code></td>
+        <td>2〜4個</td>
+        <td>その品種・スタイルならグラスから高確率で拾える核の特徴に絞ります。条件付きの特徴まで増やしすぎると、1回の試飲で全項目が揃わず順位が下がりやすくなります。</td>
+      </tr>
+      <tr>
+        <td>よくある特徴タグ<br><code>common_tags</code></td>
+        <td>5〜12個目安</td>
+        <td>ヴィンテージ・熟成・造り手・温度帯で出たり出なかったりする特徴を入れます。迷った特徴はこちらへ寄せると安定します。</td>
+      </tr>
+      <tr>
+        <td>矛盾特徴タグ<br><code>unlikely_tags</code></td>
+        <td>3〜6個</td>
+        <td>そのスタイルではまず現れない明確な外観・香り・構造を入れます。一致時は大きく減点されるため、例外があり得る特徴は避けてください。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>1-3. マスタ配信・更新設定</h3>
+  <ul>
+    <li>右上メニュー「マスタ配信・更新設定」から「今すぐ最新データを確認」を押すと、履歴や手編集済みマスタを残したまま公開マスタとタグ選択肢を最新化できます。</li>
+    <li><strong>初期状態に戻したい場合:</strong>
+      <ul>
+        <li>個別に編集したマスタを標準値へ戻したい場合は、該当レコードの編集内容をリセットするか、必要な記録をバックアップしたうえで配信マスタを再適用してください。</li>
+        <li>履歴や編集済みマスタを含めてアプリ全体を初期状態に戻したい場合は、端末設定から本アプリのストレージ（データ）を削除するか、一度アンインストールして再インストールします。</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>1-4. ZIPバックアップ書き出し／復元</h3>
+  <ul>
+    <li><strong>バックアップされるデータ:</strong> テイスティング履歴、反省メモ、ワインマスタ（カスタマイズ済みデータを含む）、アプリ設定、および添付したボトルラベル写真（<code>label_images/</code>）が 1 つの ZIP ファイルにまとまります。</li>
+    <li><strong>アプリ再インストール時やスマホ機種変更時の移行手順:</strong>
+      <ol>
+        <li>移行前（または再インストール前）の端末で、右上メニュー「ZIPバックアップ書き出し」を実行し、Google ドライブや端末のダウンロードフォルダなどアプリ外の場所へ保存します。</li>
+        <li>移行先の端末（または再インストール後のアプリ）で、右上メニュー「ZIPバックアップから復元」を選び、保存した ZIP ファイルを選択します。</li>
+      </ol>
+    </li>
+  </ul>
+  <div class="note">
+    復元を実行すると、端末内の既存データは ZIP ファイル内の内容で置き換えられます。移行先にも残したい新規記録がある場合は、復元前に必ず書き出してください。
+  </div>
+
+  <h2>2. よくある質問（FAQ）</h2>
+  <ul>
+    <li><strong>オフライン環境でも使えますか？</strong> はい。テイスティング入力・推論・履歴閲覧・写真添付はすべて端末内で完結するため、電波の届かない地下のお店でもそのまま利用できます（マスタ配信の更新確認時のみ通信します）。</li>
+    <li><strong>撮影したラベル写真はどこに保存されますか？</strong> アプリ専用領域にコピーして保存されます。アンインストールすると端末内データごと削除されるため、事前に ZIP バックアップをご利用ください。</li>
+  </ul>
+
+  <h2>3. ご注意・お問い合わせ</h2>
+  <ul>
+    <li>本アプリはアルコール飲料（ワイン）のテイスティング記録を目的としています。日本国内において20歳未満の方の飲酒は法律で禁止されています。</li>
+    <li>関連ページ: <a href="./privacy.html">プライバシーポリシー</a></li>
+    <li>お問い合わせ先: Hiroyuki Mochizuki（<a href="mailto:venus@dream.jp">venus@dream.jp</a>）</li>
+  </ul>
+</body>
+</html>
