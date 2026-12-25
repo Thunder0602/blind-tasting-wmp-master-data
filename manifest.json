@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "data_version": "2026.12.0",
-  "wine_master_url": "https://github.io",
-  "tag_master_url": "https://github.io"
+  "wine_master_url": "https://github.com/Thunder0602/blind-tasting-wmp-master-data.git/initial_wine_master.json",
+  "tag_master_url": "https://github.com/Thunder0602/blind-tasting-wmp-master-data.git/tag_master.json"
 }
